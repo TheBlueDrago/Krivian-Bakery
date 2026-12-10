@@ -1,6 +1,8 @@
 # The Krivian Bakery site: plain files in this folder, plus a small Worker (worker.js) for
-# "Sign in with Google". Google's keys are secrets on the Worker (Cloudflare dashboard,
-# Settings, Variables and Secrets): GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET.
+# "Sign in with Google" and maintenance mode. Secrets on the Worker (Cloudflare dashboard,
+# Settings, Variables and Secrets, or `npx wrangler secret put NAME`):
+#   GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET  Google sign-in
+#   OWNER_PASSWORD                          the password for krivianbakery.com/__krivian/ownerlink
 name = "krivian-bakery"
 main = "worker.js"
 compatibility_date = "2026-09-01"

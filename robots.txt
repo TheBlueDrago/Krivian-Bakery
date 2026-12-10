@@ -3,4 +3,6 @@ Allow: /
 Disallow: /billing
 Disallow: /signin
 Disallow: /auth/
+Disallow: /__krivian/
+Disallow: /maintenance
 Sitemap: https://krivianbakery.com/sitemap.xml
